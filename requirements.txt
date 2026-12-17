@@ -1,0 +1,2 @@
+# weather.py uses only the Python 3.12 standard library.
+# No third-party packages are required; this file is kept for CI compatibility.

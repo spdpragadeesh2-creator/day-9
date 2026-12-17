@@ -1,0 +1,24 @@
+# Local environment / secrets
+.env
+_env
+_.env.example
+*.env
+*.env.local
+
+# Generated previews & logs
+weather_preview.html
+*.log
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
